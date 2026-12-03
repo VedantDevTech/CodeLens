@@ -1,6 +1,0 @@
-{
-  "name": "CodeLens",
-  "description": "Interactive coding practice, Gemini live coaching, mistake diary, study planner, contests, and verifiable skill reports for students and developers.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
