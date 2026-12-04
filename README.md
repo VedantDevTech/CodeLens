@@ -7,6 +7,12 @@
 </p>
 
 **Build with Gemini · Pune Metro Edition · Everyday Productivity and Developer Tools**
+<p align="center">
+  <a href="https://codelens-app-rose.vercel.app/">
+    <img src="https://img.shields.io/badge/CodeLens-Live%20Demo-087569?style=for-the-badge&logo=vercel&logoColor=white&labelColor=20293E"
+         alt="Launch the CodeLens live demo" />
+  </a>
+</p>
 
 A student can pass a problem today and make the same mistake tomorrow. CodeLens is a proposed coding practice platform that will connect each failed test to a hint, each fix to a personal mistake diary, and each diary entry to a fresh problem the student can try independently.
 
